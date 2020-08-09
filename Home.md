@@ -1,1 +1,1 @@
-Welcome to the COSC345.2 wiki!
+Welcome to the COSC345 wiki
