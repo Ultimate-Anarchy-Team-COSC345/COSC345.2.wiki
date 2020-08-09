@@ -1,1 +1,5 @@
-Welcome to the COSC345 wiki
+# Types
+
+  - [GameOverScene](./GameOverScene)
+  - [GameScene](./GameScene)
+  - [MenuScene](./MenuScene)
