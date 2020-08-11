@@ -38,6 +38,18 @@ var screenHeight:​ CGFloat
 public override func didMove(to view:​ SKView)
 ```
 
+### `addSwipeGestureRecognizers()`
+
+Adding the swipe gestures left and right to the scene
+
+``` swift
+public func addSwipeGestureRecognizers()
+```
+
+#### Returns
+
+the array of left and right swipe gestures
+
 ### `didBegin(_:​)`
 
 Is called when a collision happens between player and food or monster
