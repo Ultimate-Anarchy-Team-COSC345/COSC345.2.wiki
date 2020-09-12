@@ -45,7 +45,7 @@ public override func didMove(to view:​ SKView)
 
 #### Parameters
 
-  - view:​ - view:​ The view that is presenting the scene.
+  - view:​ The view that is presenting the scene.
 
 ### `randomSpawningFunction()`
 
@@ -69,7 +69,7 @@ public func randomNumber(range:​ ClosedRange<Int> = 1...5) -> Int
 
 #### Parameters
 
-  - range:​ - range:​ int between 1 to 5 inclusive
+  - range:​ int between 1 to 5 inclusive
 
 #### Returns
 
@@ -85,7 +85,7 @@ public func randomNumber2(range:​ ClosedRange<Int> = 1...2) -> Int
 
 #### Parameters
 
-  - range:​ - range:​ int between 1 to 2 inclusive
+  - range:​ int between 1 to 2 inclusive
 
 #### Returns
 
@@ -102,7 +102,7 @@ public func spawnMonster(x:​ CGFloat)
 
 #### Parameters
 
-  - x:​ - x:​ a GCFloat to decide what lane the spawned monster will fall down
+  - x:​ a GCFloat to decide what lane the spawned monster will fall down
 
 #### Returns
 
@@ -119,7 +119,7 @@ public func spawnFood(x:​ CGFloat)
 
 #### Parameters
 
-  - x:​ - x:​ a GCFloat to decide what lane the spawned food will fall down
+  - x:​ a GCFloat to decide what lane the spawned food will fall down
 
 #### Returns
 
@@ -147,7 +147,7 @@ Handles the swipe gestures and decides where the player moves
 
 #### Parameters
 
-  - gesture:​ - gesture:​ left or right gesture based on users actions
+  - gesture:​ left or right gesture based on users actions
 
 ### `updateScoreValue(value:​)`
 
@@ -159,7 +159,7 @@ public func updateScoreValue(value:​ Int)
 
 #### Parameters
 
-  - value:​ - value:​ int which adds 10 to the score
+  - value:​ int which adds 10 to the score
 
 #### Returns
 
@@ -175,7 +175,7 @@ public func updateLifeValue(value:​ Int)
 
 #### Parameters
 
-  - value:​ - value:​ int which decreses the life count by 1
+  - value:​ int which decreses the life count by 1
 
 #### Returns
 
@@ -191,8 +191,8 @@ public func projectileDidCollideWithPlayer(nodeA:​ SKSpriteNode, nodeB:​ SKS
 
 #### Parameters
 
-  - nodeA:​ - nodeA:​ the node that collides with the player node
-  - nodeB:​ - nodeB:​ the player that collides with all other nodes
+  - nodeA:​ the node that collides with the player node
+  - nodeB:​ the player that collides with all other nodes
 
 ### `didBegin(_:​)`
 
@@ -204,7 +204,7 @@ public func didBegin(_ contact:​ SKPhysicsContact)
 
 #### Parameters
 
-  - contact:​ - contact:​ the collison that occurs
+  - contact:​ the collison that occurs
 
 #### Returns
 
