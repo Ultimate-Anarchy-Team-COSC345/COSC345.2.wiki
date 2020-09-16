@@ -80,7 +80,7 @@ a randomly generated int between 1 and 5 inclusive
 randomNumber2 generator to generate an int between 1 to 2 inclusive
 
 ``` swift
-public func randomNumber2(range:​ ClosedRange<Int> = 1...2) -> Int
+public func randomNumber2(range:​ ClosedRange<Int> = 1...6) -> Int
 ```
 
 #### Parameters
@@ -107,6 +107,42 @@ public func spawnMonster(x:​ CGFloat)
 #### Returns
 
 a spawned monster just on the top vertical edge of the screen based on x
+
+### `spawnHamsteak(x:​)`
+
+``` swift
+public func spawnHamsteak(x:​ CGFloat)
+```
+
+### `spawnHandsanitiser(x:​)`
+
+``` swift
+public func spawnHandsanitiser(x:​ CGFloat)
+```
+
+### `spawnToiletpaper(x:​)`
+
+``` swift
+public func spawnToiletpaper(x:​ CGFloat)
+```
+
+### `spawnCroissant(x:​)`
+
+``` swift
+public func spawnCroissant(x:​ CGFloat)
+```
+
+### `spawnMask(x:​)`
+
+``` swift
+public func spawnMask(x:​ CGFloat)
+```
+
+### `spawnVirus(x:​)`
+
+``` swift
+public func spawnVirus(x:​ CGFloat)
+```
 
 ### `spawnFood(x:​)`
 
