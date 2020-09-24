@@ -126,10 +126,10 @@ public func spawnHandsanitiser(x:​ CGFloat)
 public func spawnToiletpaper(x:​ CGFloat)
 ```
 
-### `spawnCroissant(x:​)`
+### `spawnworker(x:​)`
 
 ``` swift
-public func spawnCroissant(x:​ CGFloat)
+public func spawnworker(x:​ CGFloat)
 ```
 
 ### `spawnMask(x:​)`

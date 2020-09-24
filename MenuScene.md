@@ -18,6 +18,12 @@ public required init(coder aDecoder:​ NSCoder)
 
 ## Methods
 
+### `didMove(to:​)`
+
+``` swift
+public override func didMove(to view:​ SKView)
+```
+
 ### `touchesEnded(_:​with:​)`
 
 ``` swift
