@@ -1,7 +1,7 @@
 # GameOverScene
 
 ``` swift
-public class GameOverScene:​ SKScene
+public class GameOverScene: SKScene
 ```
 
 ## Inheritance
@@ -10,16 +10,16 @@ public class GameOverScene:​ SKScene
 
 ## Initializers
 
-### `init(coder:​)`
+### `init(coder:)`
 
 ``` swift
-public required init(coder aDecoder:​ NSCoder)
+public required init(coder aDecoder: NSCoder)
 ```
 
 ## Methods
 
-### `didMove(to:​)`
+### `didMove(to:)`
 
 ``` swift
-public override func didMove(to view:​ SKView)
+public override func didMove(to view: SKView)
 ```

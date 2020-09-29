@@ -1,7 +1,7 @@
 # GameScene
 
 ``` swift
-public class GameScene:​ SKScene, SKPhysicsContactDelegate
+public class GameScene: SKScene, SKPhysicsContactDelegate
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public class GameScene:​ SKScene, SKPhysicsContactDelegate
 
 ## Initializers
 
-### `init?(coder:​)`
+### `init?(coder:)`
 
 ``` swift
-public required init?(coder aDecoder:​ NSCoder)
+public required init?(coder aDecoder: NSCoder)
 ```
 
 ## Properties
@@ -21,18 +21,18 @@ public required init?(coder aDecoder:​ NSCoder)
 ### `screenWidth`
 
 ``` swift
-var screenWidth:​ CGFloat
+var screenWidth: CGFloat
 ```
 
 ### `screenHeight`
 
 ``` swift
-var screenHeight:​ CGFloat
+var screenHeight: CGFloat
 ```
 
 ## Methods
 
-### `didMove(to:​)`
+### `didMove(to:)`
 
 Called immediately after a scene is presented by a view. This method to creates the scene’s contents.
 A contact is used when you need to know that two bodies are touching each other
@@ -40,12 +40,12 @@ A collision is used to prevent two objects from interpenetrating each other
 An SKPhysicsBody object defines the shape and simulation parameters for a physics body in the system.
 
 ``` swift
-public override func didMove(to view:​ SKView)
+public override func didMove(to view: SKView)
 ```
 
 #### Parameters
 
-  - view:​ The view that is presenting the scene.
+  - view: The view that is presenting the scene.
 
 ### `randomSpawningFunction()`
 
@@ -59,103 +59,103 @@ randomSpawningFunction a random number is generated every 1/2 a second in which 
 
 a randomly spawned monster or food
 
-### `randomNumber(range:​)`
+### `randomNumber(range:)`
 
 randomNumber generator to generate an int between 1 to 5 inclusive
 
 ``` swift
-public func randomNumber(range:​ ClosedRange<Int> = 1...5) -> Int
+public func randomNumber(range: ClosedRange<Int> = 1...5) -> Int
 ```
 
 #### Parameters
 
-  - range:​ int between 1 to 5 inclusive
+  - range: int between 1 to 5 inclusive
 
 #### Returns
 
 a randomly generated int between 1 and 5 inclusive
 
-### `randomNumber2(range:​)`
+### `randomNumber2(range:)`
 
 randomNumber2 generator to generate an int between 1 to 2 inclusive
 
 ``` swift
-public func randomNumber2(range:​ ClosedRange<Int> = 1...6) -> Int
+public func randomNumber2(range: ClosedRange<Int> = 1...6) -> Int
 ```
 
 #### Parameters
 
-  - range:​ int between 1 to 2 inclusive
+  - range: int between 1 to 2 inclusive
 
 #### Returns
 
 a randomly generated int between 1 and 2 inclusive
 
-### `spawnMonster(x:​)`
+### `spawnMonster(x:)`
 
 spawnMonster creates a copy of monster so that many of the same monster object can be spawned
 many times and act as thier own individual entities
 
 ``` swift
-public func spawnMonster(x:​ CGFloat)
+public func spawnMonster(x: CGFloat)
 ```
 
 #### Parameters
 
-  - x:​ a GCFloat to decide what lane the spawned monster will fall down
+  - x: a GCFloat to decide what lane the spawned monster will fall down
 
 #### Returns
 
 a spawned monster just on the top vertical edge of the screen based on x
 
-### `spawnHamsteak(x:​)`
+### `spawnHamsteak(x:)`
 
 ``` swift
-public func spawnHamsteak(x:​ CGFloat)
+public func spawnHamsteak(x: CGFloat)
 ```
 
-### `spawnHandsanitiser(x:​)`
+### `spawnHandsanitiser(x:)`
 
 ``` swift
-public func spawnHandsanitiser(x:​ CGFloat)
+public func spawnHandsanitiser(x: CGFloat)
 ```
 
-### `spawnToiletpaper(x:​)`
+### `spawnToiletpaper(x:)`
 
 ``` swift
-public func spawnToiletpaper(x:​ CGFloat)
+public func spawnToiletpaper(x: CGFloat)
 ```
 
-### `spawnworker(x:​)`
+### `spawnworker(x:)`
 
 ``` swift
-public func spawnworker(x:​ CGFloat)
+public func spawnworker(x: CGFloat)
 ```
 
-### `spawnMask(x:​)`
+### `spawnMask(x:)`
 
 ``` swift
-public func spawnMask(x:​ CGFloat)
+public func spawnMask(x: CGFloat)
 ```
 
-### `spawnVirus(x:​)`
+### `spawnVirus(x:)`
 
 ``` swift
-public func spawnVirus(x:​ CGFloat)
+public func spawnVirus(x: CGFloat)
 ```
 
-### `spawnFood(x:​)`
+### `spawnFood(x:)`
 
 spawnFood creates a copy of food so that many of the same food object can be spawned
 many times and act as thier own individual entities
 
 ``` swift
-public func spawnFood(x:​ CGFloat)
+public func spawnFood(x: CGFloat)
 ```
 
 #### Parameters
 
-  - x:​ a GCFloat to decide what lane the spawned food will fall down
+  - x: a GCFloat to decide what lane the spawned food will fall down
 
 #### Returns
 
@@ -173,74 +173,74 @@ public func addSwipeGestureRecognizers()
 
 the array of left and right swipe gestures
 
-### `handleSwipe(gesture:​)`
+### `handleSwipe(gesture:)`
 
 Handles the swipe gestures and decides where the player moves
 
 ``` swift
-@objc public func handleSwipe(gesture:​ UIGestureRecognizer)
+@objc public func handleSwipe(gesture: UIGestureRecognizer)
 ```
 
 #### Parameters
 
-  - gesture:​ left or right gesture based on users actions
+  - gesture: left or right gesture based on users actions
 
-### `updateScoreValue(value:​)`
+### `updateScoreValue(value:)`
 
 Updates the score value. To win the game at the moment you need to have a score of 50
 
 ``` swift
-public func updateScoreValue(value:​ Int)
+public func updateScoreValue(value: Int)
 ```
 
 #### Parameters
 
-  - value:​ int which adds 10 to the score
+  - value: int which adds 10 to the score
 
 #### Returns
 
 the updated label score
 
-### `updateLifeValue(value:​)`
+### `updateLifeValue(value:)`
 
 Updates the life value, in a game you get three lives
 
 ``` swift
-public func updateLifeValue(value:​ Int)
+public func updateLifeValue(value: Int)
 ```
 
 #### Parameters
 
-  - value:​ int which decreses the life count by 1
+  - value: int which decreses the life count by 1
 
 #### Returns
 
 the updated hearts on the bottom of the screen
 
-### `projectileDidCollideWithPlayer(nodeA:​nodeB:​)`
+### `projectileDidCollideWithPlayer(nodeA:nodeB:)`
 
 Removes every sprite that comes in contact with the player
 
 ``` swift
-public func projectileDidCollideWithPlayer(nodeA:​ SKSpriteNode, nodeB:​ SKSpriteNode)
+public func projectileDidCollideWithPlayer(nodeA: SKSpriteNode, nodeB: SKSpriteNode)
 ```
 
 #### Parameters
 
-  - nodeA:​ the node that collides with the player node
-  - nodeB:​ the player that collides with all other nodes
+  - nodeA: the node that collides with the player node
+  - nodeB: the player that collides with all other nodes
 
-### `didBegin(_:​)`
+### `didBegin(_:)`
 
 Is called when a collision happens between player and food or monster
 
 ``` swift
-public func didBegin(_ contact:​ SKPhysicsContact)
+public func didBegin(_ contact: SKPhysicsContact)
 ```
 
 #### Parameters
 
-  - contact:​ the collison that occurs
+  - contact: the collison that occurs
 
 #### Returns
 

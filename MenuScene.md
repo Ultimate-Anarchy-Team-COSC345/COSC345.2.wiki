@@ -1,7 +1,7 @@
 # MenuScene
 
 ``` swift
-public class MenuScene:​ SKScene
+public class MenuScene: SKScene
 ```
 
 ## Inheritance
@@ -10,22 +10,22 @@ public class MenuScene:​ SKScene
 
 ## Initializers
 
-### `init(coder:​)`
+### `init(coder:)`
 
 ``` swift
-public required init(coder aDecoder:​ NSCoder)
+public required init(coder aDecoder: NSCoder)
 ```
 
 ## Methods
 
-### `didMove(to:​)`
+### `didMove(to:)`
 
 ``` swift
-public override func didMove(to view:​ SKView)
+public override func didMove(to view: SKView)
 ```
 
-### `touchesEnded(_:​with:​)`
+### `touchesEnded(_:with:)`
 
 ``` swift
-public override func touchesEnded(_ touches:​ Set<UITouch>, with event:​ UIEvent?)
+public override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?)
 ```
