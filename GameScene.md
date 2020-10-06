@@ -80,7 +80,7 @@ a randomly generated int between 1 and 5 inclusive
 randomNumber2 generator to generate an int between 1 to 2 inclusive
 
 ``` swift
-public func randomNumber2(range: ClosedRange<Int> = 1...6) -> Int
+public func randomNumber2(range: ClosedRange<Int> = 1...7) -> Int
 ```
 
 #### Parameters
